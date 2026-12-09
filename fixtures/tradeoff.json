@@ -1,0 +1,9 @@
+{
+  "critical": ["capture", "cancel", "retry", "confirm", "archive", "reopen"],
+  "cases": [
+    {"name":"shared-smoke","runtime_ms":30,"covers":["capture","cancel","confirm","archive"]},
+    {"name":"payment-life","runtime_ms":30,"covers":["capture","cancel","retry"]},
+    {"name":"order-life","runtime_ms":30,"covers":["confirm","archive","reopen"]},
+    {"name":"irrelevant-theme","runtime_ms":7,"covers":["theme-check"]}
+  ]
+}
